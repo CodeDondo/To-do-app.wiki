@@ -1,3 +1,6 @@
+# Loading
+Henter data til load
+
 # On load
 Overbanner load, samt logo og bund navigation
 
