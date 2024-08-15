@@ -24,7 +24,7 @@
     Listen bliver loadet
 
 ### Ved list load
-    Listen man klikker på henter data
+    Listen man klikker på henter data (local)
 
 ### Load list
     Siden loader layout med tilføj list og redigere + indhold til list data og bund navigation med menu
